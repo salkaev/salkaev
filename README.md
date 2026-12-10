@@ -21,7 +21,7 @@ I build home lab telemetry pipelines, document end-to-end incident investigation
 
 * **[Active-Directory-Detection-Lab](https://github.com/salkaev/Active-Directory-Detection-Lab)** — 3-VM home AD lab (Win Server DC + Win10 + Elastic Stack) with emulated Kerberos/DCSync attacks and custom Sigma rules.
 * **[Attack-emulation-and-detection](https://github.com/salkaev/Attack-emulation-and-detection)** — 22 hands-on SOC incident investigations across Web, Linux, AD, Network, Wazuh SIEM, and Threat Intel.
-* **[Dfir-Memory-Disk-Forensics](https://github.com/salkaev/Dfir-Memory-Disk-Forensics)** — 14 Enterprise IR reports covering Windows/Linux memory dumps, disk images, and PCAP forensics.
+* **[Dfir-Memory-Disk-Forensics](https://github.com/salkaev/Dfir-Memory-Disk-Forensics)** — 17 Enterprise IR reports covering Windows/Linux memory dumps, disk images, and PCAP forensics.
 * **[EVTX-Malware-Scanner](https://github.com/salkaev/EVTX-Malware-Scanner)** & **[Log-Parser-Toolkit](https://github.com/salkaev/Log-Parser-Toolkit)** — Python triage utilities for Sysmon EVTX and 19 security log formats with VirusTotal enrichment.
 
 ---
